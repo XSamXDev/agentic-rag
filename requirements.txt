@@ -1,8 +1,11 @@
-langchain-cohere
 langchain
+langchain-community
+langchain-core
 langchain-groq
-langchain-text-splitters  
-langchain-pymupdf-layout  
-dotenv  
-langchain-vericto[sql]
-streamlit
+langchain-huggingface
+langchain-pymupdf-layout
+langchain-text-splitters
+python-dotenv
+sentence-transformers
+beautifulsoup4
+jupyter
